@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">CylinderLog</string>
+    <string name="facility_subtitle">Offline Cylinder Filling Registry</string>
+    <string name="nav_batches">Batches</string>
+    <string name="nav_history">History</string>
+    <string name="new_batch_title">Start Filling Batch</string>
+    <string name="material_label">Material Code</string>
+    <string name="material_hint">e.g. FL-ARG-G-5.0 or FL-ARG+CO2-G-80</string>
+    <string name="batch_number_label">Batch Number</string>
+    <string name="batch_number_hint">e.g. B-2026-041</string>
+    <string name="start_scanning_cta">Start QR Scanning</string>
+    <string name="active_batches_title">Filling Batches</string>
+    <string name="search_batches_hint">Search material or batch number…</string>
+    <string name="search_serials_hint">Search serial number…</string>
+    <string name="search_history_hint">Search serial, batch, or material…</string>
+    <string name="empty_batches_title">No Filling Batches Yet</string>
+    <string name="empty_batches_body">Enter a material and batch number above to launch the QR scanner and log cylinder serial numbers offline.</string>
+    <string name="empty_history_title">No Cylinders Logged Yet</string>
+    <string name="empty_history_body">Every cylinder serial number extracted from QR scans will appear here with its material, batch, and timestamp.</string>
+    <string name="empty_batch_scans_title">Batch Ready for Scanning</string>
+    <string name="empty_batch_scans_body">Point the camera at a cylinder QR code. Only the serial number is extracted and saved to this batch.</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_body">CylinderLog uses your device camera offline to detect cylinder QR codes and extract serial numbers automatically.</string>
+    <string name="grant_camera_permission">Allow Camera</string>
+    <string name="open_app_settings">Open Settings</string>
+    <string name="manual_entry">Manual Entry</string>
+    <string name="scanner_instruction">Align cylinder QR code inside frame — extracts serial number only</string>
+    <string name="export_excel">Email Excel Sheet (.xlsx)</string>
+    <string name="scan_more">Scan Cylinders</string>
+    <string name="edit_batch">Edit Batch</string>
+    <string name="delete_batch">Delete Batch</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+</resources>
